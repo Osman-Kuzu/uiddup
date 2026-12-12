@@ -10,7 +10,9 @@ perl uiddup.pl passwd.txt
 duplicate uid 1000: alice,bob
 ```
 
-It reads colon-separated passwd-style rows and exits 1 when a UID has more than one name.
+## How it works
+
+uiddup reads the name and numeric UID fields from colon-separated passwd-style rows, groups names by UID, and prints every group with more than one name. It exits 1 when a duplicate UID appears.
 
 ```
 perl test_uiddup.pl
@@ -18,4 +20,4 @@ perl test_uiddup.pl
 
 Core Perl modules only.
 
-What is not built yet is in [ROADMAP.md](ROADMAP.md): Directory-service exports, malformed-row diagnostics, and system-user policy.
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
