@@ -1,0 +1,3 @@
+alice:x:1000:1000::/home/alice:/bin/sh
+bob:x:1000:1000::/home/bob:/bin/sh
+guest:x:1001:1001::/home/guest:/bin/sh
